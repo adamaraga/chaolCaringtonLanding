@@ -1,0 +1,348 @@
+.topbar {
+  width: 100vw;
+  background-color: #fff;
+
+  &__modal {
+    background-color: #fff;
+    box-shadow: 0 0 45px 0 rgba(131, 23, 254, 0.117);
+    border-radius: 10px;
+    // padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    position: absolute;
+    top: 54px;
+    right: 1.5%;
+
+    &__img {
+      & img {
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        background-color: #f8f8f8;
+        margin-bottom: 20px;
+        object-fit: cover;
+      }
+    }
+
+    & h3 {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    &__list {
+      padding: 0;
+      margin: 0;
+      width: 100%;
+      margin-top: 0px;
+
+      & li {
+        display: flex;
+        gap: 15px;
+        padding: 0 30px;
+        height: 50px;
+        align-items: center;
+        color: #696969;
+        font-weight: 300;
+        transition: 0.3s;
+        cursor: pointer;
+
+        &:hover {
+          background-color: #f8f9fa;
+        }
+
+        &.last {
+          border-top: 1px solid #f5f4f4;
+          border-bottom-left-radius: 10px;
+        }
+      }
+    }
+  }
+  &__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px var(--body-padding);
+
+    border-bottom: 1px solid #dcdcdc;
+
+    // @media screen and (max-width: 500px) {
+    //   justify-content: flex-end;
+    // }
+
+    &__left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      & p {
+        font-size: 14px;
+        color: #656565;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin: 0;
+        @media screen and (max-width: 1111px) {
+          display: none;
+        }
+
+        & i {
+          color: #e4573d;
+        }
+      }
+
+      & a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background-color: $primary-color;
+        transition: 0.3s;
+        font-size: 15px;
+
+        padding: 7px 15px;
+        color: #fff;
+        border-radius: 50px;
+
+        @media screen and (max-width: 550px) {
+          font-size: 13px;
+          padding: 5px 10px;
+        }
+      }
+    }
+
+    &__right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      @media screen and (max-width: 550px) {
+        gap: 10px;
+      }
+
+      &__acc {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        cursor: pointer;
+        font-size: 15px;
+
+        & i {
+          font-size: 22px;
+          color: $secondary-color;
+        }
+
+        @media screen and (max-width: 550px) {
+          font-size: 13px;
+
+          & i {
+            font-size: 18px;
+          }
+        }
+      }
+    }
+
+    &__cartCon {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+
+      & p {
+        display: flex;
+        position: relative;
+        align-items: center;
+        gap: 5px;
+        font-size: 15px;
+        margin: 0;
+        // color: #656565;
+        & i {
+          color: $secondary-color;
+          font-size: 22px;
+        }
+
+        @media screen and (max-width: 550px) {
+          font-size: 13px;
+
+          & i {
+            font-size: 18px;
+          }
+        }
+      }
+
+      & span {
+        position: absolute;
+        right: -5px;
+        top: -2px;
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: rgb(204, 9, 9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 10px;
+        color: #fff;
+
+        // @media screen and (max-width: 450px) {
+        //   right: 5px;
+        //   top: 5px;
+        // }
+      }
+    }
+  }
+  &__main {
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px var(--body-padding);
+    gap: 30px;
+
+    &__logo {
+      height: 65px;
+      @media screen and (max-width: 623px) {
+        height: 50px;
+      }
+    }
+
+    &__center {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+
+      @media screen and (max-width: 1200px) {
+        display: none;
+      }
+
+      & li a {
+        cursor: pointer;
+        color: #656565;
+        // font-size: 14px;
+        transition: 0.3s;
+        font-weight: 500;
+        transition: 0.3s;
+        height: 50px;
+
+        &:hover {
+          color: $primary-color;
+        }
+
+        &.sublink {
+          display: flex;
+          align-items: center;
+          gap: 5px;
+        }
+
+        // &.active {
+        //   color: $secondary-color;
+        // }
+      }
+    }
+
+    &__right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      // height: 114px;
+
+      &__searchSmall {
+        display: none;
+        @media screen and (max-width: 823px) {
+          display: inline-block;
+        }
+      }
+
+      &__menu {
+        display: none;
+        font-size: 30px;
+
+        @media screen and (max-width: 1200px) {
+          display: flex;
+          align-items: center;
+        }
+      }
+    }
+
+    &__form {
+      height: 50px;
+      width: 200px;
+      position: relative;
+
+      @media screen and (max-width: 523px) {
+        display: none;
+      }
+
+      & input {
+        width: 100%;
+        height: 100%;
+        border: none;
+        padding: 0 20px;
+        padding-right: 50px;
+        // color: #9b9b9b;
+        background: #f8f8f8;
+        border-radius: 50px;
+
+        &::placeholder {
+          color: rgb(150, 150, 150);
+        }
+
+        &:focus {
+          border: none;
+          outline: none;
+        }
+      }
+
+      & button {
+        position: absolute;
+        height: 100%;
+        width: 50px;
+        right: 0;
+        border: none;
+        cursor: pointer;
+        background-color: transparent;
+      }
+    }
+  }
+
+  &__bottom {
+    min-height: 61px;
+    background-color: $primary-colorAlt;
+    border-bottom: 4px solid $secondary-color;
+    padding: 0 var(--body-padding);
+    display: flex;
+    align-items: center;
+    &__links {
+      margin: 0;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 0;
+
+      @media screen and (max-width: 823px) {
+        display: none;
+      }
+
+      &__item {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        // color: #fff;
+
+        transition: 0.3s;
+
+        // &.active {
+        //   background-color: $secondary-color;
+        // }
+
+        // &:hover {
+        //   background-color: $secondary-color;
+        // }
+      }
+    }
+  }
+}

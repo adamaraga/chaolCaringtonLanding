@@ -1,0 +1,165 @@
+.testimonials {
+  padding: 80px var(--body-padding);
+  padding-bottom: 50px;
+  // background: #f8fafb;
+  background-image:
+    linear-gradient(rgba(13, 36, 57, 0.9), rgba(13, 36, 57, 0.9)),
+    url("../../../images/testimonial.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  //   linear-gradient(
+  //     to right,
+  //     rgba(28, 99, 162, 0.907),
+  //     rgba(193, 122, 74, 0.904)
+  //   ),
+  //   url("../../../images/conBg.jpg");
+
+  &__header {
+    text-align: center;
+    // margin-bottom: 2rem;
+
+    & h2 {
+      color: #ffffff;
+    }
+
+    & p {
+      font-size: 16px;
+      color: #f5f5f5;
+    }
+  }
+
+  &__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 1rem;
+    overflow-x: hidden;
+
+    @media screen and (max-width: 600px) {
+      padding: 30px 0;
+    }
+  }
+
+  // ensure react-slideshow container doesn't clip shadows
+  .react-slideshow-container,
+  .react-slideshow-container > div {
+    overflow: visible;
+  }
+
+  .testimonial-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 12px;
+    box-sizing: border-box;
+
+    .testimonial-card {
+      width: 400px;
+      // max-width: 90%;
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 6px 14px rgba(20, 24, 40, 0.06);
+      transition:
+        transform 280ms ease,
+        box-shadow 280ms ease,
+        opacity 280ms ease;
+      transform-origin: center center;
+      transform: scale(0.74);
+      opacity: 0.85;
+      border: 1px solid rgba(15, 23, 42, 0.04);
+
+      &__quote,
+      .testimonial-card__quote {
+        margin: 0 0 1rem 0;
+        font-size: 20px;
+        line-height: 1.45;
+        color: #111827;
+      }
+
+      &__meta,
+      .testimonial-card__meta {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+
+        & strong {
+          font-size: 12px;
+          color: $primary-color;
+        }
+        & span {
+          font-size: 12px;
+        }
+      }
+
+      &__name,
+      .testimonial-card__name {
+        font-size: 0.95rem;
+      }
+
+      &__role,
+      .testimonial-card__role {
+        font-size: 0.82rem;
+        color: #6b7280;
+      }
+    }
+
+    &--center {
+      .testimonial-card {
+        transform: scale(1.2);
+        opacity: 1;
+        box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+        z-index: 10;
+      }
+    }
+  }
+
+  // arrows override (optional)
+  // .react-slideshow-container .react-slideshow-arrow {
+  //   background: red;
+  //   border-radius: 6px;
+  //   padding: 8px;
+  //   color: #0f172a;
+  //   &:hover {
+  //     background: rgba(15, 23, 42, 0.12);
+  //   }
+  // }
+  & button {
+    // background-color: #fff !important;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12) !important;
+
+    @media screen and (max-width: 600px) {
+      background: #ebebebe4 !important;
+    }
+  }
+
+  // responsive tweaks
+  @media (max-width: 767px) {
+    padding: 50px var(--body-padding);
+
+    .testimonial-slide {
+      .testimonial-card {
+        width: 92%;
+        transform: scale(1); // center only on mobile so card fills width
+        opacity: 1;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+      }
+    }
+  }
+}
+.testimonial-stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+
+  span {
+    color: #f59e0b; // gold star
+    font-size: 1rem;
+    line-height: 1;
+  }
+}
+
+.images-wrap.horizontal {
+  align-items: center !important;
+}

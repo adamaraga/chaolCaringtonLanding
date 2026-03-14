@@ -1,0 +1,103 @@
+.about {
+  &__main {
+    // padding: 100px var(--body-padding);
+    // color: #000000;
+    font-size: 14px;
+    padding-top: 30px;
+    font-weight: 500;
+
+    & li {
+      margin-bottom: 10px;
+    }
+
+    &__stats {
+      padding: 30px 70px;
+      margin: 0 var(--body-padding);
+      // margin-top: 0;
+      position: relative;
+      top: 0px;
+      margin-bottom: 80px;
+      box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+      border-radius: 10px;
+
+      display: grid;
+      align-items: center;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      // justify-content: space-between;
+      // flex-wrap: wrap;
+      gap: 10px;
+
+      @media screen and (max-width: 700px) {
+        grid-template-columns: 1fr 1fr;
+        padding: 25px 30px;
+      }
+      @media screen and (max-width: 500px) {
+        padding: 20px 15px;
+      }
+
+      &__item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        min-width: 20%;
+
+        @media screen and (max-width: 600px) {
+          min-width: 50%;
+        }
+
+        & p {
+          margin-bottom: 15px;
+          font-size: 18px;
+          text-align: center;
+
+          @media screen and (max-width: 600px) {
+            font-size: 15px;
+          }
+        }
+
+        & span {
+          display: inline-block;
+          font-size: 40px;
+          font-weight: 600;
+
+          background-image: linear-gradient(
+            to right,
+            $primary-colorAlt,
+            $secondary-color
+          );
+          -webkit-background-clip: text;
+          background-clip: text;
+          -webkit-text-fill-color: transparent;
+          color: transparent;
+
+          @media screen and (max-width: 600px) {
+            font-size: 30px;
+          }
+        }
+      }
+    }
+
+    &__gallery {
+      display: flex;
+      align-items: center;
+
+      // gap: 10px;
+      & img {
+        width: 20%;
+        height: 250px;
+        object-fit: cover;
+
+        @media screen and (max-width: 900px) {
+          height: 150px;
+        }
+        @media screen and (max-width: 600px) {
+          height: 100px;
+        }
+        @media screen and (max-width: 500px) {
+          height: 70px;
+        }
+      }
+    }
+  }
+}

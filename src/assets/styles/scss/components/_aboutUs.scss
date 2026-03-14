@@ -1,0 +1,126 @@
+.aboutUs {
+  padding: 130px var(--body-padding);
+  // padding-top: 50px;
+  @media screen and (max-width: 900px) {
+    padding: 80px var(--body-padding);
+  }
+  @media screen and (max-width: 500px) {
+    padding: 60px var(--body-padding);
+  }
+
+  &.alt {
+    padding: 90px var(--body-padding);
+
+    @media screen and (max-width: 600px) {
+      padding: 30px var(--body-padding);
+    }
+  }
+
+  &__main {
+    display: grid;
+    gap: 7%;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+
+    &.alt {
+      grid-template-columns: 2fr 1fr;
+    }
+
+    @media screen and (max-width: 900px) {
+      grid-template-columns: 1fr;
+      gap: 50px;
+
+      &.alt {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
+  &__left {
+    position: relative;
+    margin-left: 20px;
+
+    grid-template-columns: 1fr;
+
+    @media screen and (max-width: 900px) {
+      &.alt2 {
+        display: none;
+      }
+    }
+    &__main {
+      background-image: url(../../../images/hero/2.jpeg);
+      background-size: cover;
+      background-position: top;
+      width: 100%;
+      height: 450px;
+      border-radius: 5px;
+      position: relative;
+      z-index: 2;
+      box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+
+      @media screen and (max-width: 500px) {
+        margin-top: 10px;
+      }
+      &.alt {
+        background-image: url(../../../images/hero/1.jpeg);
+      }
+      &.alt2 {
+        background-image: url(../../../images/hero/4.jpeg);
+      }
+
+      @media screen and (max-width: 900px) {
+        height: 350px;
+      }
+    }
+    & span {
+      position: absolute;
+      display: inline-block;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      left: -20px;
+      top: -20px;
+      border-radius: 5px;
+      background-image: linear-gradient(
+        to right,
+        $primary-color,
+        $secondary-color
+      );
+
+      @media screen and (max-width: 500px) {
+        top: -10px;
+      }
+    }
+  }
+
+  // & img {
+  //   width: 100%;
+  //   height: 450px;
+  //   object-fit: cover;
+
+  //   // transform: scaleX(-1);
+  // }
+
+  & h2 {
+    margin-bottom: 25px;
+  }
+
+  & p {
+    font-size: 17px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+
+    @media screen and (max-width: 800px) {
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+    @media screen and (max-width: 500px) {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+  }
+
+  & button {
+    margin-top: 30px;
+  }
+}

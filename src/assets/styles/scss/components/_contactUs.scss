@@ -1,0 +1,69 @@
+.contactUs {
+  &__mainCon {
+    padding: 130px var(--body-padding);
+    background-image:
+      linear-gradient(rgba(13, 36, 57, 0.963), rgba(13, 36, 57, 0.966)),
+      url("../../../images/conBg.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    color: #f8f8f8;
+    @media screen and (max-width: 650px) {
+      padding: 50px var(--body-padding);
+    }
+
+    &.alt {
+      background-image: none;
+      background-color: #f8fafb;
+      color: $text-color;
+    }
+  }
+
+  & h2 {
+    margin-bottom: 10px;
+  }
+  & h3 {
+    margin-bottom: 30px;
+    font-size: 16px;
+  }
+  &__main {
+    width: 100%;
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 50px;
+
+    @media screen and (max-width: 650px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__left {
+    & p {
+      margin: 0;
+      margin-bottom: 10px;
+    }
+  }
+
+  &__right {
+    background-color: #fff;
+    color: $text-color;
+    border-radius: 10px;
+    padding: 50px 7%;
+
+    &.alt {
+      box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+
+      // box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    }
+
+    & input {
+      width: 100%;
+    }
+
+    & button {
+      margin-top: 30px;
+    }
+  }
+}
