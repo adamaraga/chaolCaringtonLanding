@@ -63,7 +63,7 @@ const News = () => {
     return url.replace(/_/g, " ");
   };
 
-  const dataLoading = [1, 2, 3, 4, 5, 6];
+  const dataLoading = [1, 2, 3, 4];
 
   return (
     <div>

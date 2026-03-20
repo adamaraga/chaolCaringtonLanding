@@ -16,7 +16,7 @@ const TermsAndConditions = () => {
             By enrolling in our training programmes, purchasing
             equipment/consumables, or using our repair services, you agree to
             these Terms. These apply to all dealings with{" "}
-            <strong>CHAOL CARINGTON LTD</strong> (CAC-registered, Abuja).
+            <strong>CHAOL CARINGTON Ltd</strong> (CAC-registered, Abuja).
           </p>
 
           <div className="legal__section">

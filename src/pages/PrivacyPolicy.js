@@ -12,7 +12,7 @@ const PrivacyPolicy = () => {
       <div className="legal">
         <div className="legal__container">
           <p className="legal__intro">
-            <strong>CHAOL CARINGTON LTD</strong> is committed to protecting your
+            <strong>CHAOL CARINGTON Ltd</strong> is committed to protecting your
             personal data. We comply with the{" "}
             <strong>Nigeria Data Protection Regulation (NDPR)</strong>.
           </p>
@@ -103,7 +103,7 @@ const PrivacyPolicy = () => {
               </a>
             </p>
             <p>WhatsApp: +234 704 141 0503</p>
-            <p>Phone: 08133374900 | 090520772322</p>
+            <p>Phone: 08133374900 | 090520772322 </p>
             <p>
               Address: No. 22, 14 Road, Corner Shop, Gwarinpa Estate, Abuja,
               Nigeria.

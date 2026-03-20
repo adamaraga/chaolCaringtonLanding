@@ -94,7 +94,9 @@ function NewsDetails() {
             <div className="newsDetails__main">
               <div className="newsDetails__main__top">
                 <Link to={`/news?tag=${data?.tag?.replace(/ /g, "_")}`}>
-                  <span className="newsDetails__main__top__tag">Casino</span>
+                  <span className="newsDetails__main__top__tag">
+                    {data?.tag}
+                  </span>
                 </Link>
                 <p>
                   <i className="bx bx-calendar-alt"></i>
@@ -183,6 +185,7 @@ function NewsDetails() {
               <Loading />
             ) : (
               <div
+                className="newsDetails__wrapper__rel__main"
                 style={{ display: "flex", gap: 15, flexDirection: "column" }}
               >
                 {products?.products?.slice(0, 3)?.map((product) => {

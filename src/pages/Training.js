@@ -5,6 +5,10 @@ import hero1 from "../assets/images/hero/1.jpeg";
 import hero2 from "../assets/images/hero/2.jpeg";
 import hero3 from "../assets/images/hero/3.jpeg";
 import hero4 from "../assets/images/hero/4.jpeg";
+import hero5 from "../assets/images/hero/5.jpeg";
+import hero6 from "../assets/images/hero/6.jpeg";
+import hero7 from "../assets/images/hero/7.jpeg";
+
 import Modal from "react-modal";
 import {
   Input,
@@ -17,9 +21,9 @@ import { toast } from "react-toastify";
 const programs = [
   {
     id: "cna",
-    title: "Certified Caregivers Training",
+    title: "Certified Caregiving Training",
     durationLabel: "6 or 12 months",
-    desc: "Comprehensive patient-care training covering vital signs monitoring, personal hygiene, safety procedures, and compassionate support. Ideal for careers in hospitals, clinics, and elderly/home-care settings.",
+    desc: "Comprehensive caregiving training covering early identification, referral, screening, assessment and diagnostic services.",
     prices: {
       6: "₦350,000",
       12: "₦650,000",
@@ -28,7 +32,7 @@ const programs = [
   },
   {
     id: "med-tech",
-    title: "Certified Medical & Surgical Equipment Technician Training",
+    title: "Certified Medical & Surgical Equipment Technical Training",
     durationLabel: "6 or 12 months",
     desc: "Hands-on technical training on installation, repair, maintenance, troubleshooting, and calibration of medical devices including monitors, diagnostic equipment, and surgical tools.",
     prices: {
@@ -213,15 +217,14 @@ const Training = () => {
       <HeaderImg title="Training" />
       <section className="training">
         <div className="training__programs">
-          <h1>Our Training Programs</h1>
+          <h1>Our Training Programmes</h1>
           <p className="training__programs__descMain">
             {" "}
-            Our healthcare training programs are designed to equip students and
-            professionals with practical, job-ready skills for the modern
-            clinical environment. Through a blend of classroom instruction and
-            hands-on practice, participants gain the confidence and competence
-            required to excel in hospitals, clinics, and technical healthcare
-            roles.
+            Chaol's capacity building programmes are designed to practically
+            equip enrollees with technical skills to provide modern solutions to
+            medical, surgical and different special needs areas. Through a blend
+            of classroom instructions and hands-on practice, participants gain
+            the confidence and competence required to excel in these skills.
           </p>
           <div className="training__programs__grid">
             {programs.map((item) => (
@@ -307,8 +310,8 @@ const Training = () => {
               <div>
                 <strong>Hands-on experience</strong>
                 <p>
-                  Practical training using real medical equipment to build
-                  confidence and job-ready skills.
+                  Practical training using real medical and surgical equipment
+                  to build confidence and job-ready skills.
                 </p>
               </div>
             </div>
@@ -350,11 +353,11 @@ const Training = () => {
           </div>
         </div>
         <section className="about__main__gallery">
-          <img src={hero1} alt="" />
+          <img src={hero7} alt="" />
           <img src={hero2} alt="" />
           <img src={hero3} alt="" />
-          <img src={hero4} alt="" />
-          <img src={hero1} alt="" />
+          <img src={hero6} alt="" />
+          <img src={hero5} alt="" />
           {/* <img src={hero2} alt="" /> */}
           {/* <img src={hero3} alt="" />
                     <img src={hero1} alt="" /> */}

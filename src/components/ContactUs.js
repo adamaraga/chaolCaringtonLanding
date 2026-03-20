@@ -116,7 +116,7 @@ const ContactUs = ({ contactPage }) => {
             <p>
               <i className="bx bx-location-alt-2"></i> <b>Address</b>
             </p>
-            <p>NO 22, 14 Road, Corner Shop, Gwarinpa Estate, Abuja.</p>
+            <p>NO 22, 14 Road, Corner Shop, Gwarinpa Estate, Abuja, Nigeria.</p>
             <br />
 
             <p>
@@ -143,6 +143,9 @@ const ContactUs = ({ contactPage }) => {
             </p>
             <p>
               <a href="tel:+2349052070322">+234 905 2070 322</a>
+            </p>
+            <p>
+              <a href="tel:+2348133374900">+234 813 3374 900</a>
             </p>
           </div>
           <div

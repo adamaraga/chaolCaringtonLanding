@@ -20,7 +20,7 @@ const TopBar = () => {
   const handleSearch = () => {
     if (name) {
       navigate(`shop/${name}`);
-      setName("");
+      // setName("");
     }
   };
 
@@ -43,7 +43,7 @@ const TopBar = () => {
       <div className="topbar__top">
         <div className="topbar__top__left">
           <p>
-            <i class="bxf bx-heart"></i> Welcome to Chaol Carington LTD. We
+            <i class="bxf bx-heart"></i> Welcome to Chaol Carington Ltd. We
             provide quality products and services.
           </p>
           <a href="tel:+2347041410503">

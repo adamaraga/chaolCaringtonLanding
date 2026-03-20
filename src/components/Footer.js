@@ -26,9 +26,10 @@ const Footer = () => {
             <img src={logo} alt="logo" />
           </Link>
           <p style={{ marginBottom: 20 }}>
-            Chaol Carington LTD is a CAC-registered company based in Abuja,
-            focused on improving healthcare through capacity building, medical
-            solutions, and certified training for healthcare professionals.
+            Chaol Carington Ltd is a CAC-registered company based in Nigeria,
+            focused on improving medical and surgical equipment services through
+            sales, fabrication, capacity building of technicians and special
+            need’s caregivers
           </p>
           <SocialLinks alt={true} />
         </div>
@@ -85,8 +86,16 @@ const Footer = () => {
             </p>
           </div>
           <div className="footer__main__item__info">
+            <i class="bx bx-phone"></i>
+            <p style={{ margin: 0 }}>
+              <a href="tel:+2348133374900">+234 813 3374 900</a>
+            </p>
+          </div>
+          <div className="footer__main__item__info">
             <i class="bx bx-location-alt-2"></i>
-            <span>NO 22, 14 Road, Corner Shop, Gwarinpa Estate, Abuja.</span>
+            <span>
+              NO 22, 14 Road, Corner Shop, Gwarinpa Estate, Abuja, Nigeria.
+            </span>
           </div>
         </div>
       </div>
@@ -94,7 +103,7 @@ const Footer = () => {
       <div className="footer__bottom">
         <div>
           Copyright © {new Date().getFullYear()}{" "}
-          <span>Chaol Carington LTD</span>. All Rights Reserved.{" "}
+          <span>Chaol Carington Ltd</span>. All Rights Reserved.{" "}
           <span style={{ marginLeft: 10, color: "#333" }}>
             Powered by{" "}
             <a

@@ -49,7 +49,7 @@ const Featured = () => {
       <div className="featured__header">
         <div>
           <h2 className="featured__header__main">Featured Products</h2>
-          <h3>Wide range of medical equipments in stock</h3>
+          <h3>Wide range of medical and surgical equipments in stock</h3>
         </div>
 
         <Link to="/products">

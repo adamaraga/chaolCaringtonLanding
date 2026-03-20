@@ -6,8 +6,8 @@ export const productCategories = [
   },
   { name: "Mobility aids", link: "/products/mobility-aids" },
   {
-    name: "Lab supplies & consumables",
-    link: "/products/lab-supplies-consumables",
+    name: "Lab consumables",
+    link: "/products/lab-consumables",
   },
   { name: "Wound care items", link: "/products/wound-care-items" },
   {

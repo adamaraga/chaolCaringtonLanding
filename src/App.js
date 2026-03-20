@@ -35,6 +35,7 @@ import NewsDetails from "./pages/NewsDetails";
 import CheckoutEnroll from "./pages/CheckoutEnroll";
 import TermsAndConditions from "./pages/TermsAndConditions";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
+import "react-loading-skeleton/dist/skeleton.css";
 
 function App() {
   const { user, dispatch } = useContext(Context);

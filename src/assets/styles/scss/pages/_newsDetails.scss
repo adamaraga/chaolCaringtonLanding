@@ -5,10 +5,20 @@
     grid-template-columns: 3fr 1fr;
     gap: 5%;
 
+    @media screen and (max-width: 900px) {
+      grid-template-columns: 1fr;
+    }
+
     &__rel {
       background-color: #f1f4f7;
       padding: 20px 8%;
       border-radius: 5px;
+
+      @media screen and (max-width: 900px) {
+        padding-bottom: 50px;
+        // display: flex;
+        // grid-template-columns: 1fr 1fr 1fr 1fr;
+      }
     }
   }
   // padding: 50px var(--body-padding);

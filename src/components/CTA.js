@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const CTA = () => {
   return (
@@ -11,7 +12,9 @@ const CTA = () => {
         </p>
       </div>
 
-      <button className="btnAlt">Contact us</button>
+      <Link to="/contact">
+        <button className="btnAlt">Contact us</button>
+      </Link>
     </div>
   );
 };

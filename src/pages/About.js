@@ -1,10 +1,13 @@
 import React, { useEffect } from "react";
 import HeaderImg from "../components/HeaderImg";
 import AboutUs from "../components/AboutUs";
-import hero1 from "../assets/images/hero/1.jpeg";
+// import hero1 from "../assets/images/hero/1.jpeg";
 import hero2 from "../assets/images/hero/2.jpeg";
 import hero3 from "../assets/images/hero/3.jpeg";
-import hero4 from "../assets/images/hero/4.jpeg";
+// import hero4 from "../assets/images/hero/4.jpeg";
+import hero5 from "../assets/images/hero/5.jpeg";
+import hero6 from "../assets/images/hero/6.jpeg";
+import hero7 from "../assets/images/hero/7.jpeg";
 
 const About = () => {
   useEffect(() => {
@@ -53,15 +56,29 @@ const About = () => {
         <section style={{ background: "#f4f4f4" }} className="aboutUs alt">
           <div className="aboutUs__main alt">
             <div className="aboutUs__right">
-              <h2 className="featured__header__main">Our mission</h2>
+              <h2
+                className="featured__header__main"
+                style={{ marginBottom: 10 }}
+              >
+                Our mission
+              </h2>
 
               <p>
-                To empower the next generation of healthcare professionals
-                through high-quality, hands-on training while providing
-                reliable, affordable medical equipment, repairs, and consumables
-                to hospitals, clinics, and individuals across Abuja and Nigeria.
-                We are committed to building a healthier community by bridging
-                skills gaps and ensuring access to dependable healthcare tools.
+                To lead medical and surgical equipment sales, installation,
+                fabrication to provide access to practical, technical and
+                special needs solutions in Nigeria
+              </p>
+              <h2
+                style={{ marginBottom: 10, marginTop: 40 }}
+                className="featured__header__main"
+              >
+                Our vision
+              </h2>
+
+              <p>
+                To be a world-class medical, surgical equipment and special
+                education industry for the promotion of technical services and
+                special needs solution
               </p>
             </div>
 
@@ -74,11 +91,11 @@ const About = () => {
         </section>
 
         <section className="about__main__gallery">
-          <img src={hero1} alt="" />
+          <img src={hero7} alt="" />
           <img src={hero2} alt="" />
           <img src={hero3} alt="" />
-          <img src={hero4} alt="" />
-          <img src={hero1} alt="" />
+          <img src={hero6} alt="" />
+          <img src={hero5} alt="" />
           {/* <img src={hero2} alt="" /> */}
           {/* <img src={hero3} alt="" />
                     <img src={hero1} alt="" /> */}

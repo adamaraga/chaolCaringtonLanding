@@ -12,7 +12,7 @@ const Range = () => {
         </div>
         <div className="range__item__disc">
           <div>
-            <p>Explore our programs</p>
+            <p>Explore our programmes</p>
             <h5>Training</h5>
           </div>
 
